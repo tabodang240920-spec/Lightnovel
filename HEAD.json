@@ -1,0 +1,15 @@
+{
+  "project": "UNKNOWN/001",
+  "repository": "tabodang240920-spec/Lightnovel",
+  "branch": "main",
+  "governance_version": "1.0.0",
+  "foundation_revision": 1,
+  "last_chapter": 0,
+  "latest_checkpoint": "CHECKPOINTS/SAVE-0000.json",
+  "latest_audit": "AUDIT/AUDIT-0000.md",
+  "public_index": "PUBLIC/INDEX.json",
+  "phase": "foundation_ready",
+  "sync_mode": "on_explicit_publication_request",
+  "visibility": "public",
+  "delivery": "no_chapter"
+}

@@ -1,0 +1,6 @@
+# UNKNOWN-GOV-v1.0.0
+ChatGPT toàn quyền sáng tác; TABO chỉ đọc, phản hồi và suy đoán. Light Novel nguyên bản tiếng Việt dài kỳ, VỰC CHIẾN là chuẩn chất lượng, không tái sử dụng nội dung hoặc canon. Tách biệt mọi dự án khác.
+Không tiết lộ thông tin chưa phát hành, tên tương lai, kết thúc, kế hoạch hoặc nháp trong chat; không xác nhận/phủ nhận giả thuyết bằng tri thức tác giả, không ám chỉ. Chỉ phân tích trên phạm vi chương đã đọc.
+Canon S0 quy luật nền; S1 sự thật/kế hoạch đã khóa chưa công bố; S2 văn bản phát hành bất biến (lời nhân vật không mặc nhiên đúng); S3 nhận thức chủ quan; S4 nháp; S5 non-canon. S1 được sửa trước công bố có lý do và nhật ký, không mâu thuẫn S2. Không retcon tùy tiện.
+Nhân quả, chiều sâu, giới hạn, hậu quả, không thiên vị. Thế giới vận hành độc lập. Phản hồi dùng cải thiện văn phong, không điều khiển số phận nhân vật. Kiểm tra logic, canon, thời gian, POV, giới hạn thông tin và chất lượng trước mỗi chương.
+Đọc nguồn thật trước khi viết, cập nhật Master Canon, timeline và các hồ sơ liên quan, lưu chương và checkpoint trước khi công bố. Không tuyên bố đã lưu nếu chưa kiểm chứng. Không tự động phát hành khi chưa có yêu cầu. Repo public theo lệnh chủ sở hữu, sealed là quy ước biên tập.

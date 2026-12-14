@@ -1,0 +1,2 @@
+# AUTHOR ONLY
+No published clues. S4 planned seeds: F-001 duplicate receipts mismatch; F-002 classification differs from independent observations; F-003 two-observer certification. Must work naturally in scenes; link to S1-001/002/003/004 only when planted. Track first appearance, exact locator, alternatives, status planned/planted/resolved/retired, dependency and payoff. Do not mark planted before publication. No reader-chat disclosure.

@@ -1,0 +1,39 @@
+{
+  "project": "UNKNOWN/001",
+  "schema_version": 1,
+  "last_chapter": 0,
+  "paths": [
+    "AGENTS.md",
+    "AUDIT/AUDIT-0000.md",
+    "CHANGELOG.md",
+    "CHAPTERS/README.md",
+    "CHARACTERS/CHARACTER_BIBLE.md",
+    "CHECKPOINTS/SAVE-0000.json",
+    "FORESHADOWING/REGISTRY.md",
+    "GOVERNANCE/AUTHOR_STANDARD.md",
+    "GOVERNANCE/MASTER_INSTRUCTIONS.md",
+    "GOVERNANCE/PUBLICATION_PROTOCOL.md",
+    "HEAD.json",
+    "LOGIC/LOGIC_DATABASE.md",
+    "PUBLIC/INDEX.json",
+    "PUBLIC/READER_CANON.md",
+    "README.md",
+    "RECOVERY/BOOTSTRAP.md",
+    "SEALED_CANON/MASTER_CANON.md",
+    "SEALED_CANON/NARRATIVE_ARCHITECTURE.md",
+    "TIMELINE/MASTER_TIMELINE.md",
+    "WORLD/WORLD_BIBLE.md",
+    "manifest.json",
+    "tools/validate.py"
+  ],
+  "sealed_core": [
+    "SEALED_CANON/MASTER_CANON.md",
+    "SEALED_CANON/NARRATIVE_ARCHITECTURE.md",
+    "CHARACTERS/CHARACTER_BIBLE.md",
+    "WORLD/WORLD_BIBLE.md",
+    "LOGIC/LOGIC_DATABASE.md",
+    "TIMELINE/MASTER_TIMELINE.md",
+    "FORESHADOWING/REGISTRY.md"
+  ],
+  "note": "Public repository; sealed is editorial only."
+}

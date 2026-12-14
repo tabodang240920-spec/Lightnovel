@@ -1,0 +1,13 @@
+{
+  "project": "UNKNOWN/001",
+  "checkpoint": "UNKNOWN-SAVE-0000",
+  "previous": null,
+  "last_chapter": 0,
+  "chapter_path": null,
+  "parent_commit": "37003555976e961216b9d522fc7b4706721d3a78",
+  "foundation_revision": 1,
+  "phase": "foundation_ready",
+  "audit": "AUDIT/AUDIT-0000.md",
+  "delivery": "no_chapter",
+  "unresolved_thread_ids": []
+}
