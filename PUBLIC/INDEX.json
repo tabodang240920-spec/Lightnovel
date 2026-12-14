@@ -1,13 +1,7 @@
 {
   "project": "UNKNOWN/001",
-  "last_chapter": 1,
-  "announced_title": "ĐÊM TRỜI MỞ MẮT",
-  "chapters": [
-    {
-      "number": 1,
-      "title": "Kẻ đứng dưới bầu trời",
-      "volume": 1,
-      "path": "CHAPTERS/CH-0001.md"
-    }
-  ]
+  "last_chapter": 0,
+  "announced_title": null,
+  "chapters": [],
+  "status": "joint_foundation_intake"
 }

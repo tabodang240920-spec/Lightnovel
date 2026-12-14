@@ -1,0 +1,7 @@
+# Reboot craft references — preliminary 2026-12-15
+Actual consulted: official publisher search-result synopsis excerpts, not full manga chapters or anime episodes.
+- VIZ Jujutsu Kaisen vol 1 https://www.viz.com/manga-books/manga/jujutsu-kaisen-volume-1/product/6116 — remarkable physical strength alongside ordinary life and a freely chosen social circle. Craft takeaway: pre-existing talent does not replace personality.
+- Kodansha Fairy Tail vol 1 https://kodansha.us/series/fairy-tail/volume-1/ — Lucy's aspiration and Natsu's distinctive flaws/companionship. Craft takeaway: memorable personalities, desires, relationships coexist with impressive magic.
+- VIZ Black Clover vol 1 article https://www.viz.com/blog/posts/black-clover-vol-1 — rival/friend dynamic and appealing ensemble. Craft takeaway: relationships motivate engagement; no need to inherit Asta's weak-power model.
+- VIZ Bleach series/vol 1 https://www.viz.com/bleach and https://www.viz.com/manga-books/manga/bleach-volume-1/product/7136 — supernatural perception predates transformative encounter. Craft takeaway: pre-existing supernatural distinction can be part of everyday identity; do not copy its incident-based opening.
+No plot, world or power selected from these sources. Further research when explicitly useful in joint design.

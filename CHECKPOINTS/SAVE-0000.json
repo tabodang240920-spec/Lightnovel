@@ -4,12 +4,12 @@
   "previous": null,
   "last_chapter": 0,
   "chapter_path": null,
-  "parent_commit": "ec963aef186f3de663d0bec3327b9caff752e250",
-  "foundation_revision": 3,
-  "governance_version": "1.6.0",
-  "phase": "preproduction_paused",
+  "parent_commit": "449fcf8af687bef07d419e8e8437967436750f78",
+  "foundation_revision": 4,
+  "governance_version": "1.8.0",
+  "phase": "joint_foundation_intake",
   "audit": "AUDIT/AUDIT-0000.md",
   "delivery": "no_chapter",
   "unresolved_thread_ids": [],
-  "revision_note": "Reader wish system authorized; no specific wish or chapter released; foundation unchanged."
+  "revision_note": "Explicit reboot reset; new foundation not designed. Intake only."
 }

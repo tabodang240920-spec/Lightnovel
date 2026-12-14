@@ -1,2 +1,2 @@
 # Visual archive
-CH-0001/REGISTRY.json records chapter 1 structured visuals. Store chapter-related portable data in CH-xxxx/ or inline chapter Markdown. For each visual record id, scene anchor, type, canon_class, public_cutoff, source_pov, exact_text_or_labels, alt_description, status, verified_asset_path if any, version. No canonical art assets generated for chapter 1. Demo templates non-canon. Reader-visible archive contains disclosed material only.
+No active chapter visuals or canonical artwork. Previous chapter visual record superseded. FORMAT_LIBRARY remains non-canon reusable craft examples.
