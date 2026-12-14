@@ -1,0 +1,2 @@
+# Visual archive
+No chapters or canonical visual assets released yet. Store chapter-related portable data in CH-xxxx/ or inline chapter Markdown. For each visual record id, scene anchor, type, canon_class, public_cutoff, source_pov, exact_text_or_labels, alt_description, status (rendered_asset / structured_visual / spec_only), verified_asset_path if any, version. Record actual render/storage honestly. Reader-visible archive contains disclosed material only. The demo templates are intentionally non-canon. All visual content is subordinate to prose and governance. 
