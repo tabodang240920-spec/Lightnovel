@@ -1,7 +1,7 @@
 {
   "project": "UNKNOWN/001",
   "schema_version": 1,
-  "foundation_revision": 2,
+  "foundation_revision": 3,
   "last_chapter": 0,
   "paths": [
     "AGENTS.md",
@@ -11,9 +11,11 @@
     "CHARACTERS/CHARACTER_BIBLE.md",
     "CHECKPOINTS/SAVE-0000.json",
     "FORESHADOWING/REGISTRY.md",
+    "GOVERNANCE/ANIME_CINEMATIC_PROTOCOL.md",
     "GOVERNANCE/AURA_PROTOCOL.md",
     "GOVERNANCE/AUTHOR_STANDARD.md",
     "GOVERNANCE/CREATIVE_REFERENCE_PROTOCOL.md",
+    "GOVERNANCE/DIALOGUE_STANDARD.md",
     "GOVERNANCE/GENERAL_DESIGN.md",
     "GOVERNANCE/LIMITED_INTERVENTION.md",
     "GOVERNANCE/MASTER_INSTRUCTIONS.md",
@@ -45,9 +47,11 @@
     "FORESHADOWING/REGISTRY.md"
   ],
   "governance_paths": [
+    "GOVERNANCE/ANIME_CINEMATIC_PROTOCOL.md",
     "GOVERNANCE/AURA_PROTOCOL.md",
     "GOVERNANCE/AUTHOR_STANDARD.md",
     "GOVERNANCE/CREATIVE_REFERENCE_PROTOCOL.md",
+    "GOVERNANCE/DIALOGUE_STANDARD.md",
     "GOVERNANCE/GENERAL_DESIGN.md",
     "GOVERNANCE/LIMITED_INTERVENTION.md",
     "GOVERNANCE/MASTER_INSTRUCTIONS.md",
@@ -59,5 +63,5 @@
     "RESEARCH/REFERENCE_LIBRARY.md"
   ],
   "intervention_register": "INTERVENTIONS/REGISTER.md",
-  "note": "Public repository; sealed is editorial only. Revision 1 superseded."
+  "note": "Public repository; sealed editorial only. Revisions 1–2 superseded."
 }

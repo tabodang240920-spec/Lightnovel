@@ -2,8 +2,8 @@
   "project": "UNKNOWN/001",
   "repository": "tabodang240920-spec/Lightnovel",
   "branch": "main",
-  "governance_version": "1.1.0",
-  "foundation_revision": 2,
+  "governance_version": "1.2.0",
+  "foundation_revision": 3,
   "last_chapter": 0,
   "latest_checkpoint": "CHECKPOINTS/SAVE-0000.json",
   "latest_audit": "AUDIT/AUDIT-0000.md",
@@ -13,7 +13,9 @@
   "visibility": "public",
   "delivery": "no_chapter",
   "general_design": "approved",
+  "creative_direction": "anime_first_cinematic",
   "superseded_foundation_revisions": [
-    1
+    1,
+    2
   ]
 }

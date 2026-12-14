@@ -4,11 +4,11 @@
   "previous": null,
   "last_chapter": 0,
   "chapter_path": null,
-  "parent_commit": "514108217104a072b38c9c4d240fe2e682e7ca08",
-  "foundation_revision": 2,
+  "parent_commit": "898f4475aa9759c50603d2e5ad805e826b4e91c3",
+  "foundation_revision": 3,
   "phase": "foundation_ready",
   "audit": "AUDIT/AUDIT-0000.md",
   "delivery": "no_chapter",
   "unresolved_thread_ids": [],
-  "revision_note": "Prepublication redesign; no chapter released."
+  "revision_note": "Anime-first prepublication redesign; zero chapters."
 }
