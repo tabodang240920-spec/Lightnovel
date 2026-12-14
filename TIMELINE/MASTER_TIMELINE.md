@@ -1,2 +1,2 @@
-# AUTHOR-ONLY — S4 timeline
-Candidate era 2034, fictional Bến Ngân. Routes known throughout local recorded history; no dates for origin or war. Main 21 at opening, raised by uncle deceased before opening; parents whereabouts unknown. No birth date, cause/date of uncle death, opening day/date, or chapter events fixed. Track relative chronology and ages before publication. Last chapter reviewed 0.
+# AUTHOR-ONLY — timeline revision 4
+CH01: Bến Ngân, Vietnam, 2034, opening day D1 (date not specified). 07:12 Duy calls; before 09:00 breakfast stall, conversation with Lộc; 09:00 bến Đông, repair task and Khắc Không demonstration; late noon Lộc visits and offers potential delivery; main agrees to meet client, not confirmed trip. Main 21. Uncle died before D1, parents whereabouts unknown, exact dates not established. Last chapter reviewed 1.

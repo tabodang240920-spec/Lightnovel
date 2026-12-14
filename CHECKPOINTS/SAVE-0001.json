@@ -1,0 +1,19 @@
+{
+  "project": "UNKNOWN/001",
+  "checkpoint": "UNKNOWN-SAVE-0001",
+  "previous": "UNKNOWN-SAVE-0000",
+  "last_chapter": 1,
+  "chapter_path": "CHAPTERS/CH-0001.md",
+  "parent_commit": "78f1148bb76e4b204f920fa15ab33e6157c581a4",
+  "foundation_revision": 4,
+  "governance_version": "1.9.0",
+  "phase": "serial_publication",
+  "audit": "AUDIT/AUDIT-0001.md",
+  "delivery": "committed_delivery_unconfirmed",
+  "unresolved_thread_ids": [
+    "F001",
+    "F003",
+    "F004"
+  ],
+  "revision_note": "First new chapter; old chapter history superseded; no chapter 2."
+}

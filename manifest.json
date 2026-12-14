@@ -2,14 +2,17 @@
   "project": "UNKNOWN/001",
   "schema_version": 1,
   "foundation_revision": 4,
-  "last_chapter": 0,
+  "last_chapter": 1,
   "paths": [
     "AGENTS.md",
     "AUDIT/AUDIT-0000.md",
+    "AUDIT/AUDIT-0001.md",
     "CHANGELOG.md",
+    "CHAPTERS/CH-0001.md",
     "CHAPTERS/README.md",
     "CHARACTERS/CHARACTER_BIBLE.md",
     "CHECKPOINTS/SAVE-0000.json",
+    "CHECKPOINTS/SAVE-0001.json",
     "FORESHADOWING/REGISTRY.md",
     "GOVERNANCE/ANIME_CINEMATIC_PROTOCOL.md",
     "GOVERNANCE/AURA_PROTOCOL.md",
@@ -110,7 +113,7 @@
     "RESEARCH/REFERENCE_LIBRARY.md"
   ],
   "intervention_register": "INTERVENTIONS/REGISTER.md",
-  "note": "Revision 4 S4 proposal, governance 1.9, awaiting approval. Zero chapters; old history preserved.",
+  "note": "Foundation 4 active, governance 1.9, chapter 1. Old history superseded.",
   "visual_paths": [
     "VISUALS/FORMAT_LIBRARY.md",
     "VISUALS/README.md"

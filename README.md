@@ -1,2 +1,2 @@
-# PROJECT UNKNOWN
-Governance 1.9.0. Revision 4 original S4 foundation proposal prepared after TABO's design instruction. Old story superseded. Zero active chapters, no public title. Phase foundation_review_pending; explicit approval and chapter instruction before writing/release. No spoilers in chat. Public repo contains author-only draft files readable by anyone; avoid sealed_core to read spoiler-free.
+# PROJECT UNKNOWN — DƯỚI TRỜI VÔ CHỦ
+Governance 1.9.0, foundation 4 active. Chapter 01 available in CHAPTERS/CH-0001.md. Prior story superseded. Serial publication on explicit request only. Public repository, author-only files may contain spoilers; readers should use PUBLIC and CHAPTERS.

@@ -1,2 +1,2 @@
-# General design — revision 4 proposal
-User-approved constraints in JOINT_FOUNDATION_INTAKE, including latest character facts, living dialogue, anime-first, prior creative requirements. Haru authorized to propose a diverse original story. Candidate story details in sealed_core are S4, not yet approved. CREATIVE_DIVERSITY_PROTOCOL 1.0 applies. Zero chapters; no public title. Prior story fully superseded.
+# General design — revision 4 active
+User-approved constraints and long-term direction in JOINT_FOUNDATION_INTAKE, living dialogue, anime-first, prior creative requirements. Approval and chapter 1 authorization interpreted from TABO's explicit request to begin reading; core foundation active, unrevealed future details S4. CREATIVE_DIVERSITY_PROTOCOL 1.0 applies. Read current HEAD and public index. Prior story superseded. No automatic next chapter.

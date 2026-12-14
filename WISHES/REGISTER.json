@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "UNKNOWN/001",
   "protocol": "reader_wish_1.0",
-  "last_chapter": 0,
+  "last_chapter": 1,
   "wishes": [
     {
       "id": "WISH-0001",
@@ -16,5 +16,5 @@
       "actual_fulfillment_chapter": null
     }
   ],
-  "note": "Reboot preferences including character background and personality recorded in JOINT_FOUNDATION_INTAKE. Foundation proposal awaits approval; no chapter wishes fulfilled."
+  "note": "WISH-0001 accepted, not fulfilled; long-term relationship not introduced in opening, pacing preserved."
 }

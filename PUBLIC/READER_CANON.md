@@ -1,2 +1,2 @@
-# Reader canon
-No active chapters or title. New foundation proposed in author-only files, awaiting approval. No story revelations.
+# Reader canon — chapter 01
+DƯỚI TRỜI VÔ CHỦ, Tập 01, Chương 01 — Những con đường trên cao. Bến Ngân, Việt Nam, 2034. Đặng Thế Anh 21, lives alone, deceased uncle raised him, parents unknown. Freelance courier; cheerful and considerate. Cô Diễm, bác Lộc and friend Minh Duy introduced. Thiên Lộ and Dị Tướng described. Khắc Không demonstrated one held plane and release, multiple planes not mastered. Main chooses to meet a prospective client for a trip to Vân Khê. No chapter beyond 1.

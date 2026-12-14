@@ -1,7 +1,14 @@
 {
   "project": "UNKNOWN/001",
-  "last_chapter": 0,
-  "announced_title": null,
-  "chapters": [],
-  "status": "foundation_review_pending"
+  "last_chapter": 1,
+  "announced_title": "DƯỚI TRỜI VÔ CHỦ",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Những con đường trên cao",
+      "volume": 1,
+      "path": "CHAPTERS/CH-0001.md"
+    }
+  ],
+  "status": "serial_publication"
 }
