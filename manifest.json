@@ -31,6 +31,7 @@
     "GOVERNANCE/GRAPHIC_INSERT_PROTOCOL.md",
     "GOVERNANCE/GREAT_WAR_PROTOCOL.md",
     "GOVERNANCE/LIMITED_INTERVENTION.md",
+    "GOVERNANCE/LIVING_DIALOGUE_AND_SCENE_PROTOCOL.md",
     "GOVERNANCE/MASTER_INSTRUCTIONS.md",
     "GOVERNANCE/OPENING_PROTOCOL.md",
     "GOVERNANCE/PEAK_BATTLE_PROTOCOL.md",
@@ -89,6 +90,7 @@
     "GOVERNANCE/GRAPHIC_INSERT_PROTOCOL.md",
     "GOVERNANCE/GREAT_WAR_PROTOCOL.md",
     "GOVERNANCE/LIMITED_INTERVENTION.md",
+    "GOVERNANCE/LIVING_DIALOGUE_AND_SCENE_PROTOCOL.md",
     "GOVERNANCE/MASTER_INSTRUCTIONS.md",
     "GOVERNANCE/OPENING_PROTOCOL.md",
     "GOVERNANCE/PEAK_BATTLE_PROTOCOL.md",
@@ -106,7 +108,7 @@
     "RESEARCH/REFERENCE_LIBRARY.md"
   ],
   "intervention_register": "INTERVENTIONS/REGISTER.md",
-  "note": "Public repository; sealed editorial only. Revisions 1–2 superseded. Serial publication on request; governance 1.6.",
+  "note": "Public repository; sealed editorial only. Foundation 3 retained. Editorial hold; reboot pending, style-only governance 1.7.",
   "visual_paths": [
     "VISUALS/CH-0001/REGISTRY.json",
     "VISUALS/FORMAT_LIBRARY.md",

@@ -3,3 +3,5 @@
 2026-12-14: Governance 1.3.0 combat and war addendum.
 2026-12-15: Governance 1.4.0 visual support; 1.5.0 opening and emotion; 1.6.0 reader wishes. Foundation 3 retained.
 2026-12-15: Explicit launch authorized. Chapter 1 committed with canonical/public updates, audit, visual registry, checkpoint 0001 and wish register. Title announced. No unpublished details in reader-facing release. No background work.
+
+2026-12-15: Governance 1.7.0 style-only maintenance. TABO rejects CH01 direction, clipped dialogue and inconsistent pronouns; approves VỰC CHIẾN CH15+ as craft reference, not plot template. Add LIVING_DIALOGUE_AND_SCENE_PROTOCOL; align governance. Reboot requested then paused to save rules first. No chapter, canon, timeline or public index changes. Publication held.

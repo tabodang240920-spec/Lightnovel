@@ -2,13 +2,13 @@
   "project": "UNKNOWN/001",
   "repository": "tabodang240920-spec/Lightnovel",
   "branch": "main",
-  "governance_version": "1.6.0",
+  "governance_version": "1.7.0",
   "foundation_revision": 3,
   "last_chapter": 1,
   "latest_checkpoint": "CHECKPOINTS/SAVE-0001.json",
   "latest_audit": "AUDIT/AUDIT-0001.md",
   "public_index": "PUBLIC/INDEX.json",
-  "phase": "serial_publication",
+  "phase": "editorial_hold_reboot_pending",
   "sync_mode": "on_explicit_publication_request",
   "visibility": "public",
   "delivery": "committed_delivery_unconfirmed",
@@ -25,5 +25,7 @@
   "emotion_standard": "emotional_climax_1.0",
   "reader_wish_standard": "reader_wish_1.0",
   "reader_wish_register": "WISHES/REGISTER.json",
-  "announced_title": "ĐÊM TRỜI MỞ MẮT"
+  "announced_title": "ĐÊM TRỜI MỞ MẮT",
+  "dialogue_scene_standard": "living_dialogue_scene_1.0",
+  "reboot_status": "requested_paused_style_save_only"
 }

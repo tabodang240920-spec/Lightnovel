@@ -4,10 +4,10 @@
   "previous": "CHECKPOINTS/SAVE-0000.json",
   "last_chapter": 1,
   "chapter_path": "CHAPTERS/CH-0001.md",
-  "parent_commit": "b2cab7f1975932447e4224447efea7c2a28e2152",
+  "parent_commit": "aa50f6529e7f753c9786d327d491233783d8bb34",
   "foundation_revision": 3,
-  "governance_version": "1.6.0",
-  "phase": "serial_publication",
+  "governance_version": "1.7.0",
+  "phase": "editorial_hold_reboot_pending",
   "audit": "AUDIT/AUDIT-0001.md",
   "delivery": "committed_delivery_unconfirmed",
   "unresolved_thread_ids": [
@@ -15,5 +15,6 @@
     "U-002",
     "U-003"
   ],
-  "visual_registry": "VISUALS/CH-0001/REGISTRY.json"
+  "visual_registry": "VISUALS/CH-0001/REGISTRY.json",
+  "revision_note": "Style-only maintenance; reboot paused by TABO; story canon and chapter unchanged."
 }
