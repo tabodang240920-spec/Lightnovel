@@ -33,6 +33,7 @@
     "GOVERNANCE/PEAK_BATTLE_PROTOCOL.md",
     "GOVERNANCE/PUBLICATION_PROTOCOL.md",
     "GOVERNANCE/QUOTE_PANEL_PROTOCOL.md",
+    "GOVERNANCE/READER_WISH_PROTOCOL.md",
     "GOVERNANCE/VISUAL_CANON_POLICY.md",
     "GOVERNANCE/VISUAL_SUPPORT_PROTOCOL.md",
     "GOVERNANCE/WAR_MAP_PROTOCOL.md",
@@ -52,6 +53,7 @@
     "TIMELINE/MASTER_TIMELINE.md",
     "VISUALS/FORMAT_LIBRARY.md",
     "VISUALS/README.md",
+    "WISHES/REGISTER.json",
     "WORLD/WORLD_BIBLE.md",
     "manifest.json",
     "tools/validate.py"
@@ -88,6 +90,7 @@
     "GOVERNANCE/PEAK_BATTLE_PROTOCOL.md",
     "GOVERNANCE/PUBLICATION_PROTOCOL.md",
     "GOVERNANCE/QUOTE_PANEL_PROTOCOL.md",
+    "GOVERNANCE/READER_WISH_PROTOCOL.md",
     "GOVERNANCE/VISUAL_CANON_POLICY.md",
     "GOVERNANCE/VISUAL_SUPPORT_PROTOCOL.md",
     "GOVERNANCE/WAR_MAP_PROTOCOL.md"
@@ -99,9 +102,10 @@
     "RESEARCH/REFERENCE_LIBRARY.md"
   ],
   "intervention_register": "INTERVENTIONS/REGISTER.md",
-  "note": "Public repository; sealed editorial only. Revisions 1–2 superseded. Preproduction paused; governance 1.5.",
+  "note": "Public repository; sealed editorial only. Revisions 1–2 superseded. Preproduction paused; governance 1.6.",
   "visual_paths": [
     "VISUALS/FORMAT_LIBRARY.md",
     "VISUALS/README.md"
-  ]
+  ],
+  "reader_wish_register": "WISHES/REGISTER.json"
 }
