@@ -1,4 +1,5 @@
 # Changelog
-2026-12-14: Initialize governance 1.0.0 and foundation revision 1, zero chapters.
-2026-12-14: Approved general design; governance 1.1.0, foundation revision 2 supersedes revision 1; aura, limited intervention, reference and originality protocols. No chapters released.
-2026-12-14: TABO requests anime-first cinematic supernatural direction, natural non-subservient dialogue, removal of mandatory fictional contest safety/protection, genuine mortal stakes. Governance 1.2.0, foundation revision 3 supersede revision 2 before publication. Replace realism-based powers/world/plot core; preserve main identity, weakness/growth, independent cast, limited power authority, no spoiler and sync. Add anime cinematic and dialogue protocols; update audit/research notes. Zero chapters; checkpoint 0000 revised. Old foundations retained only in Git history. Public visibility unchanged.
+2026-12-14: Initialize governance 1.0.0 and foundation 1, zero chapters.
+2026-12-14: General redesign, governance 1.1.0 foundation 2, supersedes 1; aura, limited intervention, creative references.
+2026-12-14: Anime-first redesign, governance 1.2.0 foundation 3 supersedes 2; natural dialogue, supernatural mechanics, mortal stakes, no mandatory fictional protection.
+2026-12-14: Governance 1.3.0, foundation 3 retained with prepublication war addendum. TABO approves anime combat adaptation from Peak Battle 1.4 and peak elongated sound, cậu–tôi default, fast pacing, limited mystery, antagonist development and gradual Great War culmination. Seven combat files added; no imported source canon or claimed video viewing. Checkpoint 0000 updated. Preproduction paused, zero chapters, public unchanged.

@@ -4,11 +4,12 @@
   "previous": null,
   "last_chapter": 0,
   "chapter_path": null,
-  "parent_commit": "898f4475aa9759c50603d2e5ad805e826b4e91c3",
+  "parent_commit": "cf829962d4b1ee23c6a06350c6100344f68d3f5b",
   "foundation_revision": 3,
-  "phase": "foundation_ready",
+  "governance_version": "1.3.0",
+  "phase": "preproduction_paused",
   "audit": "AUDIT/AUDIT-0000.md",
   "delivery": "no_chapter",
   "unresolved_thread_ids": [],
-  "revision_note": "Anime-first prepublication redesign; zero chapters."
+  "revision_note": "Approved combat, pacing, dialogue and war additions; no chapter published."
 }
