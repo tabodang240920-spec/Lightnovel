@@ -2,7 +2,7 @@
   "project": "UNKNOWN/001",
   "repository": "tabodang240920-spec/Lightnovel",
   "branch": "main",
-  "governance_version": "1.4.0",
+  "governance_version": "1.5.0",
   "foundation_revision": 3,
   "last_chapter": 0,
   "latest_checkpoint": "CHECKPOINTS/SAVE-0000.json",
@@ -20,5 +20,7 @@
     1,
     2
   ],
-  "visual_standard": "visual_support_1.0"
+  "visual_standard": "visual_support_1.0",
+  "opening_standard": "opening_protocol_1.0",
+  "emotion_standard": "emotional_climax_1.0"
 }

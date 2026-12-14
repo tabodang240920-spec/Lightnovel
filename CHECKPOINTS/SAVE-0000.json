@@ -4,12 +4,12 @@
   "previous": null,
   "last_chapter": 0,
   "chapter_path": null,
-  "parent_commit": "1c73d20d40bb5316a30b5ba999d9ca19ec4a1e0c",
+  "parent_commit": "8363deff27852e076806dc64c740d8e776134150",
   "foundation_revision": 3,
-  "governance_version": "1.4.0",
+  "governance_version": "1.5.0",
   "phase": "preproduction_paused",
   "audit": "AUDIT/AUDIT-0000.md",
   "delivery": "no_chapter",
   "unresolved_thread_ids": [],
-  "revision_note": "Visual support and format library approved; foundation unchanged; no chapter or canonical art published."
+  "revision_note": "Opening depth and emotional climax protocols added; foundation unchanged; no chapter or canonical art published."
 }
