@@ -4,12 +4,12 @@
   "previous": null,
   "last_chapter": 0,
   "chapter_path": null,
-  "parent_commit": "770318ab10090b137216d6dd9e47f807392118c6",
+  "parent_commit": "2f838ea2df2286666db8ff2aee5d364c7e513e33",
   "foundation_revision": 4,
   "governance_version": "1.9.0",
   "phase": "foundation_review_pending",
   "audit": "AUDIT/AUDIT-0000.md",
   "delivery": "no_chapter",
   "unresolved_thread_ids": [],
-  "revision_note": "User character facts saved; original S4 foundation proposal, no chapters or canon lock."
+  "revision_note": "Accepted WISH-0001 and added distinct female S4 candidate with long-term slow-burn direction; no chapter or foundation lock."
 }

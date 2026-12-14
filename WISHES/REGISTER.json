@@ -3,6 +3,18 @@
   "project": "UNKNOWN/001",
   "protocol": "reader_wish_1.0",
   "last_chapter": 0,
-  "wishes": [],
+  "wishes": [
+    {
+      "id": "WISH-0001",
+      "wish": "Và tạp thêm một nhân vật nư giống linh / Ban đầu cực ghét thế anh nhứngau bị tính của cậu làm rung động nhưng làm dài hạn",
+      "reader_chapter_cutoff": 0,
+      "scope": "long-term character relationship",
+      "priority": "explicit recurring direction",
+      "status": "accepted",
+      "acknowledgment": "Additional independent female character, initial strong dislike develops slowly into affection through Thế Anh's personality; no copied identity, rushed romance or predetermined ending.",
+      "source": "TABO current design discussion",
+      "actual_fulfillment_chapter": null
+    }
+  ],
   "note": "Reboot preferences including character background and personality recorded in JOINT_FOUNDATION_INTAKE. Foundation proposal awaits approval; no chapter wishes fulfilled."
 }

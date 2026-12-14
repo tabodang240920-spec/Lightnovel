@@ -9,3 +9,5 @@
 2026-12-15: TABO explicitly authorized revoking foundation 3 and CH01, requested joint rebuilding later and intake only now. Governance 1.8, foundation revision 4 empty, new power/AURA/opening/relationship preferences recorded; remove superseded active story, chapter, visual and checkpoint, retain Git history. No new plot.
 
 2026-12-15: Record additional approved main character facts. TABO authorizes diverse creative design; prepare original S4 foundation proposal and source notes, governance 1.9, foundation_review_pending. No chapter written or released.
+
+2026-12-15: Accept WISH-0001, add distinct S4 female character candidate and long-term relationship direction per TABO; maintain pending foundation approval and zero chapters.
