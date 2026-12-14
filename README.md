@@ -1,3 +1,3 @@
-# PROJECT UNKNOWN
-Original Vietnamese anime-first modern supernatural Light Novel. Haru/ChatGPT sole author; TABO reader 001 with limited main power privilege and free-form story wishes under READER_WISH_PROTOCOL. Governance 1.6.0; foundation revision 3. Opening, emotion, AURA, combat, visual support, Great War and reader wish protocols active. Preproduction paused until explicit release request. Wishes alone do not launch chapters.
-**SPOILER WARNING:** Public repo per owner; SEALED editorial only, not privacy. Files/history visible. Reader only CHAPTERS/ and PUBLIC/. No credentials or sensitive data. Read AGENTS, HEAD, manifest, recovery to boot. On-request sync, no background work. Zero chapters released.
+# ĐÊM TRỜI MỞ MẮT — PROJECT UNKNOWN
+Original Vietnamese anime-first modern supernatural Light Novel. Haru/ChatGPT sole author; TABO reader 001 with limited main power privilege and free-form reader wishes. Governance 1.6.0; foundation revision 3. Chapter 1 published; next chapter only upon explicit request. Wishes alone do not launch chapters.
+**SPOILER WARNING:** Public repo per owner; SEALED editorial only, not privacy. Files/history visible. Reader only CHAPTERS/ and PUBLIC/. No credentials or sensitive data. Read AGENTS, HEAD, manifest, recovery to boot. On-request sync, no background work.

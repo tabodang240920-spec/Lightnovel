@@ -1,2 +1,2 @@
 # Official chapters
-No chapter released. CH-0001.md onward, immutable official texts.
+Chapter 1 published: CH-0001.md — Kẻ đứng dưới bầu trời. Official released texts immutable.

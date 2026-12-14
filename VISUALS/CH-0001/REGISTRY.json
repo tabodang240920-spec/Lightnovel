@@ -1,0 +1,65 @@
+{
+  "chapter": 1,
+  "visuals": [
+    {
+      "id": "V-0001-01",
+      "type": "selection_result",
+      "scene_anchor": "Chiếc bảng điện tử bên sân hiện lên kết quả.",
+      "canon_class": "canon_visual",
+      "public_cutoff": 1,
+      "source_pov": "in-world test display",
+      "exact_text_or_labels": [
+        "KỲ TUYỂN CHỌN — NHÓM ỨNG PHÓ ĐỘC LẬP",
+        "Thí sinh: Đặng Thế Anh",
+        "Nội dung: Duy trì tác động của Vọng",
+        "Mốc yêu cầu: 1,00 giây",
+        "Kết quả: 0,08 giây",
+        "KHÔNG ĐẠT"
+      ],
+      "alt_description": "Selection result, 0.08 seconds against 1 second",
+      "status": "structured_visual",
+      "version": 1
+    },
+    {
+      "id": "V-0001-02",
+      "type": "chat",
+      "scene_anchor": "Đến gần chín giờ, điện thoại sáng lên.",
+      "canon_class": "canon_visual",
+      "public_cutoff": 1,
+      "source_pov": "main's phone",
+      "exact_text_or_labels": [
+        [
+          "MẸ — 20:54",
+          "Thi xong chưa con?"
+        ],
+        [
+          "THẾ ANH",
+          "Xong rồi mẹ. Hôm nay con chưa đậu."
+        ],
+        [
+          "MẸ",
+          "Ừ. Về nhà nhớ ăn gì đó nhé."
+        ],
+        [
+          "MẸ",
+          "Cái áo khoác con mặc lâu rồi, cuối tuần mẹ với con đi mua cái mới."
+        ],
+        [
+          "THẾ ANH",
+          "Thôi mẹ, áo đó còn tốt mà."
+        ],
+        [
+          "MẸ",
+          "Mẹ biết. Nhưng mẹ muốn mua cho con."
+        ],
+        [
+          "THẾ ANH",
+          "Dạ. Cuối tuần con về."
+        ]
+      ],
+      "alt_description": "Mother and son exchange text after failed test; last message follows intervening prose.",
+      "status": "structured_visual",
+      "version": 1
+    }
+  ]
+}

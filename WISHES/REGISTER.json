@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "UNKNOWN/001",
   "protocol": "reader_wish_1.0",
-  "last_chapter": 0,
+  "last_chapter": 1,
   "wishes": [],
-  "note": "Reader wish mechanism authorized; no specific story wish submitted in this turn. Existing approved design remains in governance."
+  "note": "No specific reader wish submitted as of chapter 1."
 }

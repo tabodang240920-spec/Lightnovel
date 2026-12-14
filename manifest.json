@@ -2,14 +2,17 @@
   "project": "UNKNOWN/001",
   "schema_version": 1,
   "foundation_revision": 3,
-  "last_chapter": 0,
+  "last_chapter": 1,
   "paths": [
     "AGENTS.md",
     "AUDIT/AUDIT-0000.md",
+    "AUDIT/AUDIT-0001.md",
     "CHANGELOG.md",
+    "CHAPTERS/CH-0001.md",
     "CHAPTERS/README.md",
     "CHARACTERS/CHARACTER_BIBLE.md",
     "CHECKPOINTS/SAVE-0000.json",
+    "CHECKPOINTS/SAVE-0001.json",
     "FORESHADOWING/REGISTRY.md",
     "GOVERNANCE/ANIME_CINEMATIC_PROTOCOL.md",
     "GOVERNANCE/AURA_PROTOCOL.md",
@@ -51,6 +54,7 @@
     "SEALED_CANON/MASTER_CANON.md",
     "SEALED_CANON/NARRATIVE_ARCHITECTURE.md",
     "TIMELINE/MASTER_TIMELINE.md",
+    "VISUALS/CH-0001/REGISTRY.json",
     "VISUALS/FORMAT_LIBRARY.md",
     "VISUALS/README.md",
     "WISHES/REGISTER.json",
@@ -102,8 +106,9 @@
     "RESEARCH/REFERENCE_LIBRARY.md"
   ],
   "intervention_register": "INTERVENTIONS/REGISTER.md",
-  "note": "Public repository; sealed editorial only. Revisions 1–2 superseded. Preproduction paused; governance 1.6.",
+  "note": "Public repository; sealed editorial only. Revisions 1–2 superseded. Serial publication on request; governance 1.6.",
   "visual_paths": [
+    "VISUALS/CH-0001/REGISTRY.json",
     "VISUALS/FORMAT_LIBRARY.md",
     "VISUALS/README.md"
   ],
