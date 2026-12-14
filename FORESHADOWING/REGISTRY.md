@@ -1,2 +1,2 @@
-# Foreshadowing registry — empty workspace / revision 4
-No approved story facts or design. Old foundation 1–3 superseded by TABO. Do not restore or reuse old content. No plot construction during joint_foundation_intake. Approved creative preferences are in GOVERNANCE/JOINT_FOUNDATION_INTAKE.md, not story canon. Last chapter reviewed 0.
+# AUTHOR-ONLY — S4 setup candidates
+No planted or published clues. Candidate setups: familiar local route access and reciprocal obligations (later stakes in access conflict), main's single-plane timing limit (later earned control), divergent views of route ownership (later opposition), small voluntary commitments (later relationship/payoff). These are craft intentions not mandatory mystery hints. Do not treat as established facts or invent hidden lineage. Last chapter reviewed 0.

@@ -21,6 +21,7 @@
     "GOVERNANCE/CHAT_SCREEN_PROTOCOL.md",
     "GOVERNANCE/COMBAT_AUDIT.md",
     "GOVERNANCE/COMBAT_CHOREOGRAPHY.md",
+    "GOVERNANCE/CREATIVE_DIVERSITY_PROTOCOL.md",
     "GOVERNANCE/CREATIVE_REFERENCE_PROTOCOL.md",
     "GOVERNANCE/DIALOGUE_STANDARD.md",
     "GOVERNANCE/EMOTIONAL_CLIMAX_PROTOCOL.md",
@@ -81,6 +82,7 @@
     "GOVERNANCE/CHAT_SCREEN_PROTOCOL.md",
     "GOVERNANCE/COMBAT_AUDIT.md",
     "GOVERNANCE/COMBAT_CHOREOGRAPHY.md",
+    "GOVERNANCE/CREATIVE_DIVERSITY_PROTOCOL.md",
     "GOVERNANCE/CREATIVE_REFERENCE_PROTOCOL.md",
     "GOVERNANCE/DIALOGUE_STANDARD.md",
     "GOVERNANCE/EMOTIONAL_CLIMAX_PROTOCOL.md",
@@ -108,7 +110,7 @@
     "RESEARCH/REFERENCE_LIBRARY.md"
   ],
   "intervention_register": "INTERVENTIONS/REGISTER.md",
-  "note": "Revision 4 empty intake workspace. Old 1–3 superseded. Governance 1.8; no new plot. Public Git history retained.",
+  "note": "Revision 4 S4 proposal, governance 1.9, awaiting approval. Zero chapters; old history preserved.",
   "visual_paths": [
     "VISUALS/FORMAT_LIBRARY.md",
     "VISUALS/README.md"

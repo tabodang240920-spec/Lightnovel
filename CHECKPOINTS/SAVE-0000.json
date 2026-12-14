@@ -4,12 +4,12 @@
   "previous": null,
   "last_chapter": 0,
   "chapter_path": null,
-  "parent_commit": "449fcf8af687bef07d419e8e8437967436750f78",
+  "parent_commit": "770318ab10090b137216d6dd9e47f807392118c6",
   "foundation_revision": 4,
-  "governance_version": "1.8.0",
-  "phase": "joint_foundation_intake",
+  "governance_version": "1.9.0",
+  "phase": "foundation_review_pending",
   "audit": "AUDIT/AUDIT-0000.md",
   "delivery": "no_chapter",
   "unresolved_thread_ids": [],
-  "revision_note": "Explicit reboot reset; new foundation not designed. Intake only."
+  "revision_note": "User character facts saved; original S4 foundation proposal, no chapters or canon lock."
 }

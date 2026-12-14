@@ -7,3 +7,5 @@
 2026-12-15: Governance 1.7.0 style-only maintenance. TABO rejects CH01 direction, clipped dialogue and inconsistent pronouns; approves VỰC CHIẾN CH15+ as craft reference, not plot template. Add LIVING_DIALOGUE_AND_SCENE_PROTOCOL; align governance. Reboot requested then paused to save rules first. No chapter, canon, timeline or public index changes. Publication held.
 
 2026-12-15: TABO explicitly authorized revoking foundation 3 and CH01, requested joint rebuilding later and intake only now. Governance 1.8, foundation revision 4 empty, new power/AURA/opening/relationship preferences recorded; remove superseded active story, chapter, visual and checkpoint, retain Git history. No new plot.
+
+2026-12-15: Record additional approved main character facts. TABO authorizes diverse creative design; prepare original S4 foundation proposal and source notes, governance 1.9, foundation_review_pending. No chapter written or released.

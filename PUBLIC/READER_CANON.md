@@ -1,2 +1,2 @@
 # Reader canon
-No active chapters or title. Previous story and CH01 explicitly superseded. Joint intake only.
+No active chapters or title. New foundation proposed in author-only files, awaiting approval. No story revelations.
