@@ -1,7 +1,7 @@
-# AUTHOR ONLY
-C-001 Lâm Kha, 19, junior courier, observant of physical discrepancies, impatient with bureaucracy, keeps duplicate receipts, poor at public confrontation. Wants steady pay for guardian. Growth from personal proof to public responsibility. No genius deduction; baseline health.
-C-002 Nghi Dư, 21, trainee surveyor, proud of procedural competence, family benefits from core routes. Wants certification; dislikes unverified claims; independent agency, no automatic romance.
-C-003 Bà Vân, guardian, former ferry mechanic, chronic lung illness, practical, values autonomy; treatment recurring expense, not disposable motivation.
-C-004 Trác Liêm, dispatcher, prioritizes mass survival under budget pressure, knows emergency policy but not all consequences; capable of compassion and culpability.
-C-005 Mộc Nhiên, remote repair coordinator, resists outside rescue at cost of local agency; independent objectives and local conflicts.
-Track chapter, time, location, condition, knowledge, goals, relations, inventory as material. All details not set remain unknown.
+# AUTHOR ONLY — revision 2
+C-001 Đặng Thế Anh, male 21, fictional TABO avatar, no relation to other projects. Civilian maintenance assistant; genuine low throughput and short endurance despite years of drills. Persistent, observant in repetitive work, self-conscious about low scores, avoids asking for help, can be envious. Wants steady qualification and independence. Baseline uninjured, no secret power. Appearance, family names and romance not yet fixed; do not import real personal details.
+C-002 Lê Nhật Minh, male 22, skilled inspection trainee; high accuracy, modest capacity; ambitious for professional recognition, uncomfortable with politically connected peers, seeks stable employment for younger sibling. Independent progression; not automatic rival/friend.
+C-003 Nguyễn An Chi, female 23, rehabilitation engineering assistant; ordinary coupling ability, strong measurement skills, wants open research standards and career independence. Can oppose unsafe choices; not automatic love interest or support-only role.
+C-004 Phạm Quốc Khang, male 27, certified field responder, powerful short-burst transfer, accumulated shoulder injury, prioritizes crew safety and promotion in tension. His own arc concerns sustainable leadership and limits; not permanent measuring stick for main.
+C-005 Vũ Thiên Hà, female 21, competitive certification candidate with high output and low fine control; family pressures, independent goal of winning a regional professional placement; trains continually, own failures, no automatic antagonist.
+No cast details have been published. Track time/location/condition/knowledge/goal/relations/skill evidence/resources per chapter. Track independent offscreen actions only when fixed in canon. Five initial central roles are not necessarily a team.

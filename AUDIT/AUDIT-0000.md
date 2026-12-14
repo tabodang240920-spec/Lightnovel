@@ -1,2 +1,2 @@
-# Bootstrap audit
-Governance and foundation prepared; no chapter assessed or scored. Public repo authorized; sealed is not privacy. Remote verification required after commit.
+# Bootstrap audit — revision 2
+No chapter yet, no literary score assigned. General design requirements incorporated: main identity/age/true weakness, gradual progress after event, modern supernatural society, independent supporting development, aura, limited power intervention, creative reference permission, no spoiler, transactional sync. Author chose specific historical anchors and mechanisms under delegated authority. Objective/subjective and planned/planted distinguished. Revision 1 retired before publication, no published canon affected. Source review initial publisher synopses only, not full works. Structural readback to be performed after commit; no claim of executed local validator. Repository public by owner instruction.

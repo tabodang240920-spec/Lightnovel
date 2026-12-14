@@ -1,6 +1,9 @@
-# AUTHOR ONLY
-L-001 Safe route requires validity window, intact marks, independent observations and maintenance. Ledger alone cannot create route.
-L-002 Re-measurement needs access, people, time, equipment, risk. No one self-certifies; conflicting readings repeat or close route. Fraud changes records not measurements.
-L-003 Failure isolates or harms travelers; settlements persist and need supplies. Track travel cost and elapsed time.
-L-004 Knowledge channels, delays, permissions; distinguish witness, inference, rumor, institution assertion and fact. No omniscience.
-L-005 No resurrection, time travel, chosen-one exception, retroactive memory deletion. Rule expansions require mechanism, limits and cost.
+# AUTHOR ONLY — S0 rules rev2
+L-001 Track energy source, material path, anchoring/reaction force, load direction/rate, duration and output. Coupling reroutes existing mechanical work; finite stored energy and losses. Cannot create net work from nothing, ignore recoil, affect arbitrary remote matter, heal by wish, reverse time or resurrect.
+L-002 Eight axes: capacity (work usable before fatigue), peak rate, control precision, compatibility/interaction, bodily tolerance, experience, adaptation potential, attention under stress. Measure in scenario not single universal rank. Willpower cannot replace physical limits.
+L-003 Interface requires a continuous compatible path or deliberate contact through engineered coupling media. Distance, joints, material transitions and imperfect geometry cause attenuation and delay. No unlimited range; quantitative boundaries established through repeated in-story tests and documented before escalation.
+L-004 Tissue receives strain and dissipated heat. Repeated use needs recovery, nutrition, training, rehab; injury may worsen or persist. Progress plateaus and regressions allowed. User intervention cannot retroactively erase costs. Main begins weak across actual output/tolerance; adaptation is practice-dependent, not dormant infinite pool.
+L-005 Counterplay via geometry, isolation, timing, competing loads, material compatibility and attention; skill can beat higher output only with credible gap and conditions. Team coordination has communication costs and risk transfer. Physical and civilian consequences persist.
+L-006 Knowledge channels and sensor errors: witness vs inference vs official claim vs author fact; no omniscient characters. Metrics have confidence intervals, context and incentives. Logs may be incomplete/falsified, physical evidence not automatically so. 
+L-007 Aura is literary effect; visible coupling signature when physically justified, not supernatural stat or unconditional intimidation. Reactions depend on awareness and experience. 
+L-008 Escalation requires mechanism, cost, prior evidence, counters, consequence and timeline. No copied named powers or franchise-specific classification.
